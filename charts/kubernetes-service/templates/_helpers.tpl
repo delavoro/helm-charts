@@ -66,3 +66,17 @@ Create the name of the service account to use
 {{- default "default" .Values.serviceAccount.name }}
 {{- end }}
 {{- end }}
+
+{{/*
+Create the name of the Gateway.
+*/}}
+{{- define "kubernetes-service.gatewayName" -}}
+{{- printf "%s-gateway" (include "kubernetes-service.fullname" .) | trunc 63 | trimSuffix "-" }}
+{{- end }}
+
+{{/*
+Create the name of the GatewayClass.
+*/}}
+{{- define "kubernetes-service.gatewayClassName" -}}
+{{- printf "%s-gatewayclass" (include "kubernetes-service.fullname" .) | trunc 63 | trimSuffix "-" }}
+{{- end }}

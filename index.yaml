@@ -2,6 +2,15 @@ apiVersion: v1
 entries:
   kubernetes-service:
   - apiVersion: v2
+    created: "2026-12-01T20:36:35.738194+02:00"
+    description: General Helm chart for services deployed in Kubernetes
+    digest: 72a3ee32d2de97fdff14e18290a29462c3d53a98a279993b7274cdf5d6f03a0c
+    name: kubernetes-service
+    type: application
+    urls:
+    - kubernetes-service-1.0.14.tgz
+    version: 1.0.14
+  - apiVersion: v2
     created: "2026-07-09T23:29:39.769289+03:00"
     description: General Helm chart for services deployed in Kubernetes
     digest: 9452da098e8587f63772ce72b53d443d296c432d0aced3abcf008833a23f66cc
@@ -127,4 +136,4 @@ entries:
     urls:
     - kubernetes-service-1.0.0.tgz
     version: 1.0.0
-generated: "2026-07-09T23:29:39.7666+03:00"
+generated: "2026-12-01T20:36:35.733966+02:00"
