@@ -16,6 +16,7 @@ spec:
       labels:
         app: {{ include "kubernetes-service.name" . }}
     spec:
+      serviceAccountName: {{ include "kubernetes-service.serviceAccountName" . }}
       imagePullSecrets:
         {{- toYaml .Values.imagePullSecrets | nindent 8 }}
       securityContext:
