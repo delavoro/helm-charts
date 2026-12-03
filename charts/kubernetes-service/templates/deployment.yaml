@@ -11,8 +11,10 @@ spec:
       app: {{ include "kubernetes-service.name" . }}
   template:
     metadata:
+      {{- with .Values.podAnnotations }}
       annotations:
-        {{- toYaml .Values.podAnnotations | nindent 8 }}
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
       labels:
         app: {{ include "kubernetes-service.name" . }}
     spec:
